@@ -1,0 +1,4 @@
+a.out
+*.out
+*.vcd
+after_test.hex
